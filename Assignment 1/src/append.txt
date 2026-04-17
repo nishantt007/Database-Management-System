@@ -1,0 +1,5 @@
+Tell me something about yourself.
+Include your name, age and salary.
+Name = e
+Age = 6
+Name = 30.500000
